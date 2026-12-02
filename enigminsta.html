@@ -76,8 +76,9 @@
 
 	      <p>
 	      	Quatre énigmes sont actuellement disponibles !<br>
-	        Rendez-vous directement à l’énigme de votre choix : 
-	        
+	        Rendez-vous directement à l’énigme de votre choix (8 énigmes actuellement disponibles) : <br>
+	       </p>
+	       <p class="center">
 	          <input type="number" id="choix" placeholder="Num° énigme">
 
 				<button type="button" onclick="allerVersEnigme()">
@@ -89,19 +90,75 @@
 	      
 	      <!-- ###################### section 2: Enigm'Insta suivant ###################### -->
 
-	      <section id="enigme7" class="a1b1">
+	      <section id="enigme9" class="a1b1">
 	        <h3>
-	            <strong>Enigme numéro 8</strong>
+	            <strong>Enigme numéro 9</strong>
 	        </h3>
 
 
 	        <p>
-	        	L'énigme numéro 8 sera publiée demain pour suivre le calendrier de l'avant !<br><br>
+	        	L'énigme numéro 9 sera publiée demain pour suivre le calendrier de l'avant !<br><br>
 	        	A bientôt !!!
 	        </p>
 	        
 
 	      </section>
+
+
+<!-- ###################### section 1: Enigm'Insta 7 ###################### -->
+
+	      <section id="enigme8" class="a1b1">
+	        <h3>
+	          <time datetime="2026-12-02">
+	            <strong>Enigme numéro 8 du 2 juillet 2026</strong>
+	          </time>
+	        </h3>
+
+	        <div class="img">
+	          <img 
+	            src="img/num8.svg" 
+	            alt="Enigme numéro 8" 
+	          />
+	        </div>
+
+	        	<p class="disclaimer">
+			  		/!\ Les réponses doivent être écrites en <strong>minuscules et sans accents</strong> et les espaces sont importants /!\
+			 	</p>
+
+	        <div class="bouton">
+	        	
+			    <input type="text" id="reponse8" placeholder="Entrer votre réponse">
+			    <button onclick="tester(
+			      'reponse8',
+			      'LW',
+			      'message8',
+			      'Bravo ! La solution est bien LW !'
+			    )">
+			      Tester !
+			    </button>
+
+			    <div id="message8" class="solution_test"></div>
+
+			  </div>
+
+
+
+			<div>
+			  <button onclick="afficherTexte('texte8')">
+			    Afficher la solution et l'explication !
+			  </button>
+
+			  <p id="texte8" class="solution">
+			  	La solution est <strong>LW</strong> !<br><br>
+
+				LW sont les initiales de Larry Walters qui réalisa son rêve de voler en 1982. <br>
+				Il avait fixé 45 ballons-sondes gonflés à l'hélium sur une chaise et s'envola à 4600m d'altitude !
+			  </p>
+			</div>
+
+	      </section>
+
+
 
 <!-- ###################### section 1: Enigm'Insta 7 ###################### -->
 
