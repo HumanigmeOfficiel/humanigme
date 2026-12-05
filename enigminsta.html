@@ -76,7 +76,7 @@
 
 	      <p>
 	      	Quatre énigmes sont actuellement disponibles !<br>
-	        Rendez-vous directement à l’énigme de votre choix (9 énigmes actuellement disponibles) : <br>
+	        Rendez-vous directement à l’énigme de votre choix (11 énigmes actuellement disponibles) : <br>
 	       </p>
 	       <p class="center">
 	          <input type="number" id="choix" placeholder="Num° énigme">
@@ -90,19 +90,76 @@
 	      
 	      <!-- ###################### section 2: Enigm'Insta suivant ###################### -->
 
-	      <section id="enigme11" class="a1b1">
+	      <section id="enigme12" class="a1b1">
 	        <h3>
-	            <strong>Enigme numéro 11</strong>
+	            <strong>Enigme numéro 12</strong>
 	        </h3>
 
 
 	        <p>
-	        	L'énigme numéro 11 sera publiée demain pour suivre le calendrier de l'avant !<br><br>
+	        	L'énigme numéro 12 sera publiée demain pour suivre le calendrier de l'avant !<br><br>
 	        	A bientôt !!!
 	        </p>
 	        
 
 	      </section>
+
+
+<!-- ###################### section 1: Enigm'Insta 11 ###################### -->
+
+	      <section id="enigme11" class="a1b1">
+	        <h3>
+	          <time datetime="2026-12-05">
+	            <strong>Enigme numéro 11 du 5 décembre 2026</strong>
+	          </time>
+	        </h3>
+
+	        <div class="img">
+	          <img 
+	            src="img/num11.svg" 
+	            alt="Enigme numéro 11" 
+	          />
+	        </div>
+
+	        	<p class="disclaimer">
+			  		/!\ Les réponses doivent être écrites en <strong>minuscules et sans accents</strong> et les espaces sont importants /!\
+			 	</p>
+
+	        <div class="bouton">
+	        	
+			    <input type="text" id="reponse11" placeholder="Entrer votre réponse">
+			    <button onclick="tester(
+			      'reponse11',
+			      'cesar',
+			      'message11',
+			      'Bravo ! La solution est bien César !'
+			    )">
+			      Tester !
+			    </button>
+
+			    <div id="message11" class="solution_test"></div>
+
+			  </div>
+
+
+
+			<div>
+			  <button onclick="afficherTexte('texte11')">
+			    Afficher la solution et l'explication !
+			  </button>
+
+			  <p id="texte11" class="solution">
+			  	La solution est <strong>César</strong> !<br><br>
+
+				Le cryptage par substitution, remplacer une lettre par une autre, fait partie des plus vieux systèmes de cryptographie. <br>
+
+				Le cryptage par décalage de lettre est appelé le code de César, qui l'utilisa fréquemment pour ses correspondances !
+			</div>
+
+	      </section>
+
+
+
 
 
 <!-- ###################### section 1: Enigm'Insta 10 ###################### -->
