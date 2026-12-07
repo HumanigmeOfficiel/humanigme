@@ -76,7 +76,7 @@
 
 	      <p>
 	      	Quatre énigmes sont actuellement disponibles !<br>
-	        Rendez-vous directement à l’énigme de votre choix (12 énigmes actuellement disponibles) : <br>
+	        Rendez-vous directement à l’énigme de votre choix (13 énigmes actuellement disponibles) : <br>
 	       </p>
 	       <p class="center">
 	          <input type="number" id="choix" placeholder="Num° énigme">
@@ -90,19 +90,81 @@
 	      
 	      <!-- ###################### section 2: Enigm'Insta suivant ###################### -->
 
-	      <section id="enigme12" class="a1b1">
+	      <section id="enigme14" class="a1b1">
 	        <h3>
-	            <strong>Enigme numéro 13</strong>
+	            <strong>Enigme numéro 14</strong>
 	        </h3>
 
 
 	        <p>
-	        	L'énigme numéro 13 sera publiée demain pour suivre le calendrier de l'avant !<br><br>
+	        	L'énigme numéro 14 sera publiée demain pour suivre le calendrier de l'avant !<br><br>
 	        	A bientôt !!!
 	        </p>
 	        
 
 	      </section>
+
+
+<!-- ###################### section 1: Enigm'Insta 13 ###################### -->
+
+	      <section id="enigme13" class="a1b1">
+	        <h3>
+	          <time datetime="2026-12-07">
+	            <strong>Enigme numéro 13 du 7 décembre 2026</strong>
+	          </time>
+	        </h3>
+
+	        <div class="img">
+	          <img 
+	            src="img/num13.svg" 
+	            alt="Enigme numéro 13" 
+	          />
+	        </div>
+
+	        <div class="img">
+	          <img 
+	            src="img/num13b.svg" 
+	            alt="Enigme numéro 13b" 
+	          />
+	        </div>
+
+	        	<p class="disclaimer">
+			  		/!\ Les réponses doivent être écrites en <strong>minuscules et sans accents</strong> et les espaces sont importants /!\
+			 	</p>
+
+	        <div class="bouton">
+	        	
+			    <input type="text" id="reponse13" placeholder="Entrer votre réponse">
+			    <button onclick="tester(
+			      'reponse13',
+			      'adn',
+			      'message13',
+			      'Bravo ! La solution est bien adn !'
+			    )">
+			      Tester !
+			    </button>
+
+			    <div id="message12" class="solution_test"></div>
+
+			  </div>
+
+
+
+			<div>
+			  <button onclick="afficherTexte('texte13')">
+			    Afficher la solution et l'explication !
+			  </button>
+
+			  <p id="texte13" class="solution">
+			  	La solution est <strong>ADN</strong> !<br><br>
+
+				Voici la première image de la molécule d'ADN obtenue par Rosalind Franklin par cristallographie aux rayons X en 1962 !<br>
+
+				De cette image on peut déduire la double hélice d'ADN bien connue, pour les initiés en tous cas..!
+			</div>
+
+	      </section>
+
 
 
 <!-- ###################### section 1: Enigm'Insta 12 ###################### -->
@@ -130,7 +192,7 @@
 			    <input type="text" id="reponse12" placeholder="Entrer votre réponse">
 			    <button onclick="tester(
 			      'reponse12',
-			      'protéine',
+			      'proteine',
 			      'message12',
 			      'Bravo ! La solution est bien protéine !'
 			    )">

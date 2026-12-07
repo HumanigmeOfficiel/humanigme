@@ -183,7 +183,8 @@ li{
   border-bottom: 1px dotted #171305;
 }
 
-.img img {
+
+.img img{
   max-width: 400px;
   height: 400px;
   display: block;
