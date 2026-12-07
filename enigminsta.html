@@ -76,7 +76,7 @@
 
 	      <p>
 	      	Quatre énigmes sont actuellement disponibles !<br>
-	        Rendez-vous directement à l’énigme de votre choix (11 énigmes actuellement disponibles) : <br>
+	        Rendez-vous directement à l’énigme de votre choix (12 énigmes actuellement disponibles) : <br>
 	       </p>
 	       <p class="center">
 	          <input type="number" id="choix" placeholder="Num° énigme">
@@ -92,17 +92,74 @@
 
 	      <section id="enigme12" class="a1b1">
 	        <h3>
-	            <strong>Enigme numéro 12</strong>
+	            <strong>Enigme numéro 13</strong>
 	        </h3>
 
 
 	        <p>
-	        	L'énigme numéro 12 sera publiée demain pour suivre le calendrier de l'avant !<br><br>
+	        	L'énigme numéro 13 sera publiée demain pour suivre le calendrier de l'avant !<br><br>
 	        	A bientôt !!!
 	        </p>
 	        
 
 	      </section>
+
+
+<!-- ###################### section 1: Enigm'Insta 12 ###################### -->
+
+	      <section id="enigme12" class="a1b1">
+	        <h3>
+	          <time datetime="2026-12-06">
+	            <strong>Enigme numéro 12 du 6 décembre 2026</strong>
+	          </time>
+	        </h3>
+
+	        <div class="img">
+	          <img 
+	            src="img/num12.svg" 
+	            alt="Enigme numéro 12" 
+	          />
+	        </div>
+
+	        	<p class="disclaimer">
+			  		/!\ Les réponses doivent être écrites en <strong>minuscules et sans accents</strong> et les espaces sont importants /!\
+			 	</p>
+
+	        <div class="bouton">
+	        	
+			    <input type="text" id="reponse12" placeholder="Entrer votre réponse">
+			    <button onclick="tester(
+			      'reponse12',
+			      'protéine',
+			      'message12',
+			      'Bravo ! La solution est bien protéine !'
+			    )">
+			      Tester !
+			    </button>
+
+			    <div id="message12" class="solution_test"></div>
+
+			  </div>
+
+
+
+			<div>
+			  <button onclick="afficherTexte('texte12')">
+			    Afficher la solution et l'explication !
+			  </button>
+
+			  <p id="texte12" class="solution">
+			  	La solution est <strong>Protéine</strong> !<br><br>
+
+				Les protéines sont des molécules qui sont créées grâce "au mode d'emplois" qu'est notre génome !<br>
+
+				Les protéines, telles des outils, présentent des formes variées pour permettre à notre corps de fonctionner !<br>
+
+				Il existe environ plus de 20 000 protéines différentes dans notre corps !<br>
+			</div>
+
+	      </section>
+
 
 
 <!-- ###################### section 1: Enigm'Insta 11 ###################### -->
