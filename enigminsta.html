@@ -76,7 +76,7 @@
 
 	      <p>
 	      	Quatre énigmes sont actuellement disponibles !<br>
-	        Rendez-vous directement à l’énigme de votre choix (13 énigmes actuellement disponibles) : <br>
+	        Rendez-vous directement à l’énigme de votre choix (14 énigmes actuellement disponibles) : <br>
 	       </p>
 	       <p class="center">
 	          <input type="number" id="choix" placeholder="Num° énigme">
@@ -90,19 +90,72 @@
 	      
 	      <!-- ###################### section 2: Enigm'Insta suivant ###################### -->
 
-	      <section id="enigme14" class="a1b1">
+	      <section id="enigme15" class="a1b1">
 	        <h3>
-	            <strong>Enigme numéro 14</strong>
+	            <strong>Enigme numéro 15</strong>
 	        </h3>
 
 
 	        <p>
-	        	L'énigme numéro 14 sera publiée demain pour suivre le calendrier de l'avant !<br><br>
+	        	L'énigme numéro 15 sera publiée demain pour suivre le calendrier de l'avant !<br><br>
 	        	A bientôt !!!
 	        </p>
 	        
 
 	      </section>
+
+
+<!-- ###################### section 1: Enigm'Insta 14 ###################### -->
+
+	      <section id="enigme14" class="a1b1">
+	        <h3>
+	          <time datetime="2026-12-09">
+	            <strong>Enigme numéro 14 du 9 décembre 2026</strong>
+	          </time>
+	        </h3>
+
+	        <div class="img">
+	          <img 
+	            src="img/num14.svg" 
+	            alt="Enigme numéro 14" 
+	          />
+	        </div>
+
+	        	<p class="disclaimer">
+			  		/!\ Les réponses doivent être écrites en <strong>minuscules et sans accents</strong> et les espaces sont importants /!\
+			 	</p>
+
+	        <div class="bouton">
+	        	
+			    <input type="text" id="reponse14" placeholder="Entrer votre réponse">
+			    <button onclick="tester(
+			      'reponse14',
+			      'oignon',
+			      'message14',
+			      'Bravo ! La solution est bien oignon !'
+			    )">
+			      Tester !
+			    </button>
+
+			    <div id="message14" class="solution_test"></div>
+
+			  </div>
+
+
+
+			<div>
+			  <button onclick="afficherTexte('texte14')">
+			    Afficher la solution et l'explication !
+			  </button>
+
+			  <p id="texte14" class="solution">
+			  	La solution est <strong>oignon</strong> !<br><br>
+
+				"Oignon" est un ancien nom donné aux montres à gousset en raison de leurs protections qui permettaient de les ouvrir comme... des épluchures d'oignons !
+			</div>
+
+	      </section>
+
 
 
 <!-- ###################### section 1: Enigm'Insta 13 ###################### -->
