@@ -76,7 +76,7 @@
 
 	      <p>
 	      	Quatre énigmes sont actuellement disponibles !<br>
-	        Rendez-vous directement à l’énigme de votre choix (14 énigmes actuellement disponibles) : <br>
+	        Rendez-vous directement à l’énigme de votre choix (15 énigmes actuellement disponibles) : <br>
 	       </p>
 	       <p class="center">
 	          <input type="number" id="choix" placeholder="Num° énigme">
@@ -90,9 +90,9 @@
 	      
 	      <!-- ###################### section 2: Enigm'Insta suivant ###################### -->
 
-	      <section id="enigme15" class="a1b1">
+	      <section id="enigme16" class="a1b1">
 	        <h3>
-	            <strong>Enigme numéro 15</strong>
+	            <strong>Enigme numéro 16</strong>
 	        </h3>
 
 
@@ -103,6 +103,59 @@
 	        
 
 	      </section>
+
+
+<!-- ###################### section 1: Enigm'Insta 15 ###################### -->
+
+	      <section id="enigme15" class="a1b1">
+	        <h3>
+	          <time datetime="2026-12-10">
+	            <strong>Enigme numéro 15 du 10 décembre 2026</strong>
+	          </time>
+	        </h3>
+
+	        <div class="img">
+	          <img 
+	            src="img/num15.svg" 
+	            alt="Enigme numéro 15" 
+	          />
+	        </div>
+
+	        	<p class="disclaimer">
+			  		/!\ Les réponses doivent être écrites en <strong>minuscules et sans accents</strong> et les espaces sont importants /!\
+			 	</p>
+
+	        <div class="bouton">
+	        	
+			    <input type="text" id="reponse15" placeholder="Entrer votre réponse">
+			    <button onclick="tester(
+			      'reponse15',
+			      'clavicorde',
+			      'message15',
+			      'Bravo ! La solution est bien Clavicorde !'
+			    )">
+			      Tester !
+			    </button>
+
+			    <div id="message15" class="solution_test"></div>
+
+			  </div>
+
+
+
+			<div>
+			  <button onclick="afficherTexte('texte15')">
+			    Afficher la solution et l'explication !
+			  </button>
+
+			  <p id="texte15" class="solution">
+				Voici la photo du clavicorde dit de Lépante fabriqué vers la fin du 16ème siècle.<br>
+				Cet instrument est un ancêtre du piano !
+			</div>
+
+	      </section>
+
+
 
 
 <!-- ###################### section 1: Enigm'Insta 14 ###################### -->
